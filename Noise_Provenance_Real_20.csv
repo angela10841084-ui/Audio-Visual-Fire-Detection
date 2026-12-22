@@ -1,0 +1,164 @@
+﻿video_id,window,noise_type,target_snr_db,actual_snr_db,noise_file,silent_window
+normal/Rain_in_OfficeMax_parking_lot.webm,0,Real,20,20.000000003793264,2-107228-B-44.wav,False
+normal/NYC_Subway_train_of_R68_cars.webm,0,Real,20,19.9999999903657,1-56234-A-9.wav,False
+normal/NYC_Subway_train_of_R68_cars.webm,1,Real,20,20.000000002248402,5-214869-A-9.wav,False
+normal/NYC_Subway_train_of_R68_cars.webm,2,Real,20,20.00000000456803,4-156227-A-9.wav,False
+normal/NYC_Subway_train_of_R68_cars.webm,3,Real,20,20.000000000895888,1-22882-A-44.wav,False
+normal/Traffic_flow_in_front_of_UI_.webm,0,Real,20,20.00000000559689,1-18527-A-44.wav,False
+normal/Traffic_flow_in_front_of_UI_.webm,1,Real,20,20.000000016253384,2-107228-B-44.wav,False
+normal/Traffic_flow_in_front_of_UI_.webm,2,Real,20,19.999999995871296,5-251962-A-47.wav,False
+normal/Traffic_flow_in_front_of_UI_.webm,3,Real,20,20.000000028351295,1-60676-A-34.wav,False
+normal/PAX_2008_opening_day_line.webm,0,Real,20,20.000000003211134,2-106015-B-44.wav,False
+normal/PAX_2008_opening_day_line.webm,1,Real,20,19.999999993533592,1-58846-A-34.wav,False
+normal/PAX_2008_opening_day_line.webm,2,Real,20,19.999999982838077,2-108767-C-9.wav,False
+normal/PAX_2008_opening_day_line.webm,3,Real,20,20.000000004729543,1-50455-A-44.wav,False
+normal/PAX_2008_opening_day_line.webm,4,Real,20,20.000000001102194,1-61261-A-44.wav,False
+normal/Thier-Galerie_Dortmund_-_Rolltreppen_2017.webm,0,Real,20,19.99999999295025,2-106849-A-47.wav,False
+normal/Thier-Galerie_Dortmund_-_Rolltreppen_2017.webm,1,Real,20,19.999999997824116,1-18527-A-44.wav,False
+normal/Thier-Galerie_Dortmund_-_Rolltreppen_2017.webm,2,Real,20,20.00000000839744,3-126391-B-27.wav,False
+normal/Thier-Galerie_Dortmund_-_Rolltreppen_2017.webm,3,Real,20,20.000000002303032,3-128160-A-44.wav,False
+normal/Thier-Galerie_Dortmund_-_Rolltreppen_2017.webm,4,Real,20,19.999999992839747,2-109231-A-9.wav,False
+normal/Moving_Train.webm,0,Real,20,20.00000000772651,4-145081-A-9.wav,False
+normal/Moving_Train.webm,1,Real,20,19.9999999972771,4-171652-A-44.wav,False
+normal/Moving_Train.webm,2,Real,20,20.0000000108812,5-221878-A-34.wav,False
+normal/Moving_Train.webm,3,Real,20,20.00000000554797,1-43807-D-47.wav,False
+normal/Moving_Train.webm,4,Real,20,19.99999998737345,3-166546-A-34.wav,False
+normal/Grand_Fountain_Warsaw_gn1.webm,0,Real,20,19.999999996554198,4-186936-A-44.wav,False
+normal/Grand_Fountain_Warsaw_gn1.webm,1,Real,20,20.00000000461833,1-22882-A-44.wav,False
+normal/Grand_Fountain_Warsaw_gn1.webm,2,Real,20,19.999999991958745,1-50661-A-44.wav,False
+normal/Grand_Fountain_Warsaw_gn1.webm,3,Real,20,20.000000003976464,5-243773-A-44.wav,False
+normal/Grand_Fountain_Warsaw_gn1.webm,4,Real,20,20.00000000156308,4-186940-A-44.wav,False
+fire/R0010053.MP4,0,Real,20,19.999999994574893,3-127890-C-9.wav,False
+fire/R0010053.MP4,1,Real,20,20.00000001883665,3-112397-A-9.wav,False
+fire/R0010053.MP4,2,Real,20,20.00000002341071,3-128512-B-47.wav,False
+fire/R0010053.MP4,3,Real,20,20.000000001666404,2-73544-A-27.wav,False
+fire/GOPR8359 (2).MP4,0,Real,20,20.000000001405024,5-147297-A-27.wav,False
+fire/GOPR8359 (2).MP4,1,Real,20,20.000000006418585,2-96904-A-27.wav,False
+fire/GOPR8359 (2).MP4,2,Real,20,20.000000010145428,2-108767-A-9.wav,False
+normal/Water_birds_56.webm,0,Real,20,20.00000001542047,2-83536-A-27.wav,False
+normal/Water_birds_56.webm,1,Real,20,20.000000012414198,1-18527-B-44.wav,False
+normal/Water_birds_56.webm,2,Real,20,20.000000007564015,1-50454-A-44.wav,False
+normal/Water_birds_56.webm,3,Real,20,20.000000010894578,3-118069-B-27.wav,False
+normal/Water_birds_56.webm,4,Real,20,20.000000010772908,5-235507-A-44.wav,False
+fire/R0010047 (1).MP4,0,Real,20,20.000000000324107,3-126391-B-27.wav,False
+fire/R0010047 (1).MP4,1,Real,20,19.999999943631774,2-81112-A-34.wav,False
+fire/R0010047 (1).MP4,2,Real,20,19.999999988693254,4-154405-A-27.wav,False
+fire/R0010047 (1).MP4,3,Real,20,19.999999989795683,1-61261-A-44.wav,False
+fire/DJI_0554.MP4,0,Real,20,20.00000001413376,5-215449-A-47.wav,False
+fire/DJI_0554.MP4,1,Real,20,19.99999998785769,4-161105-B-47.wav,False
+fire/DJI_0554.MP4,2,Real,20,19.999999987050913,1-58923-B-27.wav,False
+"fire/24-02-2023_Warszawa_pożar_na_Kabatach,_13.webm",0,Real,20,19.99999999447979,2-81190-A-34.wav,False
+"fire/24-02-2023_Warszawa_pożar_na_Kabatach,_13.webm",1,Real,20,20.000000008899438,5-236299-A-34.wav,False
+"fire/24-02-2023_Warszawa_pożar_na_Kabatach,_13.webm",2,Real,20,20.00000001834679,5-215449-A-47.wav,False
+"fire/24-02-2023_Warszawa_pożar_na_Kabatach,_13.webm",3,Real,20,20.000000016339126,5-180229-A-27.wav,False
+"fire/24-02-2023_Warszawa_pożar_na_Kabatach,_13.webm",4,Real,20,19.999999975249747,3-119455-A-44.wav,False
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,0,Real,20,19.999999995670613,1-39835-A-9.wav,False
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,1,Real,20,19.9999999920156,2-109231-B-9.wav,False
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,2,Real,20,20.000000014789915,1-69165-A-34.wav,False
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,3,Real,20,20.00000000080285,2-108766-A-9.wav,False
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,4,Real,20,20.00000001416464,2-106014-A-44.wav,False
+normal/Soundscape_of_kitchen_fan.webm,0,Real,20,20.000000013152288,5-238938-A-27.wav,False
+normal/Soundscape_of_kitchen_fan.webm,1,Real,20,19.99999998864633,5-235507-A-44.wav,False
+normal/Soundscape_of_kitchen_fan.webm,2,Real,20,19.999999972422337,4-159426-A-9.wav,False
+normal/Soundscape_of_kitchen_fan.webm,3,Real,20,19.999999996693923,4-251959-A-47.wav,False
+normal/Soundscape_of_kitchen_fan.webm,4,Real,20,19.999999994475004,3-121348-A-9.wav,False
+normal/European_robin_singing_in_reeds_02.webm,0,Real,20,19.999999999881936,4-161105-B-47.wav,False
+normal/European_robin_singing_in_reeds_02.webm,1,Real,20,20.00000001094032,2-78651-A-44.wav,False
+normal/European_robin_singing_in_reeds_02.webm,2,Real,20,19.999999995809368,3-147342-A-34.wav,False
+normal/European_robin_singing_in_reeds_02.webm,3,Real,20,19.999999986891623,4-144468-B-27.wav,False
+normal/European_robin_singing_in_reeds_02.webm,4,Real,20,20.000000013930244,5-236299-A-34.wav,False
+normal/In_a_street_eatery_(Mazar-I-Sharif).webm,0,Real,20,20.000000002758064,2-107228-A-44.wav,False
+normal/In_a_street_eatery_(Mazar-I-Sharif).webm,1,Real,20,19.999999993452306,2-106015-A-44.wav,False
+normal/In_a_street_eatery_(Mazar-I-Sharif).webm,2,Real,20,19.999999996063643,1-60676-A-34.wav,False
+normal/In_a_street_eatery_(Mazar-I-Sharif).webm,3,Real,20,20.00000002261247,5-235507-A-44.wav,False
+fire/R0010031.MP4,0,Real,20,19.999999995905814,2-94230-A-27.wav,False
+fire/R0010031.MP4,1,Real,20,19.99999999498113,3-146186-A-44.wav,False
+fire/R0010031.MP4,2,Real,20,19.999999994872134,5-251962-A-47.wav,False
+fire/R0010031.MP4,3,Real,20,20.000000000047528,2-83536-A-27.wav,False
+normal/Washing_machine_120fps.webm,0,Real,20,20.000000011538923,1-101404-A-34.wav,False
+normal/Washing_machine_120fps.webm,1,Real,20,19.999999996805048,1-68734-A-34.wav,False
+normal/Washing_machine_120fps.webm,2,Real,20,20.000000009878292,2-106015-A-44.wav,False
+normal/Washing_machine_120fps.webm,3,Real,20,20.000000008047728,2-107228-B-44.wav,False
+normal/Washing_machine_120fps.webm,4,Real,20,19.99999998302753,2-108767-B-9.wav,False
+fire/02815 (2).MTS,0,Real,20,20.00000000677067,4-186936-A-44.wav,False
+fire/R0010050 (1).MP4,0,Real,20,20.00000000127634,4-161105-B-47.wav,False
+fire/R0010050 (1).MP4,1,Real,20,20.00000000758833,3-100024-A-27.wav,False
+fire/R0010050 (1).MP4,2,Real,20,20.000000001337778,1-36929-A-47.wav,False
+fire/R0010050 (1).MP4,3,Real,20,19.999999988105237,2-78799-A-47.wav,False
+fire/DJI_0962.MP4,0,Real,20,20.00000000415042,4-188287-A-9.wav,False
+fire/DJI_0962.MP4,1,Real,20,20.000000003620848,4-161103-A-47.wav,False
+fire/DJI_0962.MP4,2,Real,20,19.999999986279622,1-24796-A-47.wav,False
+fire/DJI_0962.MP4,3,Real,20,19.99999998637911,4-154405-A-27.wav,False
+fire/DJI_0940.MP4,0,Real,20,19.9999999863998,5-212050-A-27.wav,False
+fire/DJI_0940.MP4,1,Real,20,20.000000001297657,1-43764-A-34.wav,False
+normal/Robot_vacuum_cleaner_-_Japan_-_2024_June_24.webm,0,Real,20,19.99999999289333,4-186962-A-44.wav,False
+normal/Robot_vacuum_cleaner_-_Japan_-_2024_June_24.webm,1,Real,20,19.999999987293247,2-108767-B-9.wav,False
+normal/Robot_vacuum_cleaner_-_Japan_-_2024_June_24.webm,2,Real,20,19.999999990114603,5-242711-A-9.wav,False
+normal/Robot_vacuum_cleaner_-_Japan_-_2024_June_24.webm,3,Real,20,20.000000007413078,4-251959-A-47.wav,False
+normal/Robot_vacuum_cleaner_-_Japan_-_2024_June_24.webm,4,Real,20,20.000000003219647,1-39835-A-9.wav,False
+normal/Industrial_vacuum_cleaner_in_operation.webm,0,Real,20,19.999999989380775,3-115387-C-47.wav,False
+normal/Industrial_vacuum_cleaner_in_operation.webm,1,Real,20,20.000000018769747,2-81112-A-34.wav,False
+normal/Industrial_vacuum_cleaner_in_operation.webm,2,Real,20,20.00000000569157,3-126391-B-27.wav,False
+normal/Industrial_vacuum_cleaner_in_operation.webm,3,Real,20,19.999999992787465,5-222041-A-9.wav,False
+normal/Industrial_vacuum_cleaner_in_operation.webm,4,Real,20,20.00000002339754,4-195451-A-44.wav,False
+fire/R0010048 (1).MP4,0,Real,20,20.00000000423221,1-56234-A-9.wav,False
+fire/R0010048 (1).MP4,1,Real,20,19.99999999952714,3-115387-C-47.wav,False
+fire/R0010048 (1).MP4,2,Real,20,20.00000000985285,5-185516-A-27.wav,False
+fire/R0010048 (1).MP4,3,Real,20,19.99999996744421,2-83688-A-34.wav,False
+fire/GOPR9146 (2).MP4,0,Real,20,20.000000002258176,2-107228-B-44.wav,False
+fire/GOPR9146 (2).MP4,1,Real,20,20.00000000639836,2-82071-A-27.wav,False
+fire/GOPR9146 (2).MP4,2,Real,20,20.000000011622173,1-43807-D-47.wav,False
+fire/GOPR9146 (2).MP4,3,Real,20,19.999999992509906,1-11687-A-47.wav,False
+fire/GOPR9146 (2).MP4,4,Real,20,19.999999966780816,4-179836-A-34.wav,False
+fire/00236.MTS,0,Real,20,20.00000001375105,2-87282-A-34.wav,False
+fire/00236.MTS,1,Real,20,20.00000001817789,5-180229-A-27.wav,False
+fire/00236.MTS,2,Real,20,20.000000010196043,3-118069-B-27.wav,False
+fire/DJI_0037.MP4,0,Real,20,19.999999959936105,4-216349-A-34.wav,False
+fire/DJI_0037.MP4,1,Real,20,20.000000005892783,4-161099-B-47.wav,False
+fire/GOPR8363 (2).MP4,0,Real,20,19.999999992703145,4-154405-B-27.wav,False
+fire/GOPR8363 (2).MP4,1,Real,20,19.999999972228636,3-115387-C-47.wav,False
+fire/GOPR8363 (2).MP4,2,Real,20,20.000000022045135,5-221878-A-34.wav,False
+fire/GOPR8363 (2).MP4,3,Real,20,19.999999989793707,3-112522-A-27.wav,False
+fire/GOPR8363 (2).MP4,4,Real,20,19.9999999903103,3-155659-A-34.wav,False
+fire/R0010048.MP4,0,Real,20,20.000000010880207,2-109231-C-9.wav,False
+fire/R0010048.MP4,1,Real,20,20.000000000224496,4-136381-A-9.wav,False
+fire/R0010048.MP4,2,Real,20,19.99999999993979,3-127890-A-9.wav,False
+fire/R0010048.MP4,3,Real,20,20.000000004106873,5-180229-A-27.wav,False
+normal/Escalator_in_Yumeshima_station.webm,0,Real,20,19.999999995561964,3-143560-A-47.wav,False
+normal/Escalator_in_Yumeshima_station.webm,1,Real,20,20.000000029721278,3-143562-A-47.wav,False
+normal/Escalator_in_Yumeshima_station.webm,2,Real,20,19.99999999016509,2-98866-A-47.wav,False
+normal/Soundscapes_of_Stockholm_(4)_-_street.webm,0,Real,20,20.000000009979896,2-108767-A-9.wav,False
+normal/Soundscapes_of_Stockholm_(4)_-_street.webm,1,Real,20,19.999999998896307,3-124925-A-9.wav,False
+normal/Soundscapes_of_Stockholm_(4)_-_street.webm,2,Real,20,19.999999998755822,2-83667-A-34.wav,False
+normal/Soundscapes_of_Stockholm_(4)_-_street.webm,3,Real,20,19.999999999157517,4-264453-A-34.wav,False
+normal/Soundscapes_of_Stockholm_(4)_-_street.webm,4,Real,20,20.00000001184601,4-215635-A-34.wav,False
+fire/02814 (2).MTS,0,Real,20,19.999999981580757,5-240671-A-44.wav,False
+fire/02814 (2).MTS,1,Real,20,20.000000011700937,1-36929-A-47.wav,False
+fire/02814 (2).MTS,2,Real,20,20.000000014612603,4-173865-A-9.wav,False
+normal/testneg02.808.avi,0,Real,20,19.9999999964737,4-264453-A-34.wav,False
+normal/testneg02.808.avi,1,Real,20,20.000000022096188,4-154405-A-27.wav,False
+normal/testneg02.808.avi,2,Real,20,20.000000012600193,4-188287-A-9.wav,False
+normal/testneg02.808.avi,3,Real,20,19.99999999806157,4-161105-B-47.wav,False
+normal/testneg02.808.avi,4,Real,20,19.99999999274536,3-118069-A-27.wav,False
+fire/GOPR8356 (2).MP4,0,Real,20,19.999999996431004,1-17092-A-27.wav,False
+fire/GOPR8356 (2).MP4,1,Real,20,20.000000008652833,3-259622-A-44.wav,False
+normal/Escalator_video.webm,0,Real,20,19.99999998736715,4-161099-A-47.wav,False
+normal/Escalator_video.webm,1,Real,20,20.000000001398163,4-251959-A-47.wav,False
+normal/Escalator_video.webm,2,Real,20,20.000000001848996,3-259622-A-44.wav,False
+normal/Escalator_video.webm,3,Real,20,19.9999999860017,5-244327-A-34.wav,False
+normal/Escalator_video.webm,4,Real,20,19.999999984835945,2-108767-B-9.wav,False
+fire/GOPR9145 (2).MP4,0,Real,20,19.99999997987266,5-209992-B-44.wav,False
+fire/GOPR9145 (2).MP4,1,Real,20,20.00000000203282,4-144468-B-27.wav,False
+fire/GOPR9145 (2).MP4,2,Real,20,19.99999997015299,4-136381-A-9.wav,False
+fire/GOPR9145 (2).MP4,3,Real,20,20.000000004220073,4-195451-A-44.wav,False
+fire/GOPR9145 (2).MP4,4,Real,20,20.000000005493412,1-50454-A-44.wav,False
+fire/GOPR8562.MP4,0,Real,20,20.000000016028064,3-147342-A-34.wav,False
+fire/GOPR8562.MP4,1,Real,20,20.00000001292085,2-106487-A-44.wav,False
+fire/GOPR8562.MP4,2,Real,20,19.99999998951025,3-100024-B-27.wav,False
+fire/GOPR8562.MP4,3,Real,20,19.999999993372782,4-215635-A-34.wav,False
+fire/GOPR8562.MP4,4,Real,20,20.000000027151753,1-58923-A-27.wav,False
+normal/Parts_washer.webm,0,Real,20,20.000000011795287,4-161105-A-47.wav,False
+normal/Parts_washer.webm,1,Real,20,19.999999999392813,5-215447-A-47.wav,False
+normal/Parts_washer.webm,2,Real,20,20.000000006613657,4-201988-A-44.wav,False
+normal/Parts_washer.webm,3,Real,20,19.999999983375695,2-82071-A-27.wav,False
+normal/Parts_washer.webm,4,Real,20,19.999999985140512,3-112397-A-9.wav,False

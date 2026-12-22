@@ -1,0 +1,19 @@
+﻿scenario,type,noise_type,snr_db,brightness,Model,Weight_A,Weight_B,Weight_C,Protocol_Core,Accuracy,Precision,Recall,F1,BCE_Loss,TN,FP,FN,TP
+Compound Gaussian 20 dB + 0.5,Compound,Gaussian,20.0,0.5,A+C_Initial,0.5,0.0,0.5,True,0.675,0.6060606060606061,1.0,0.7547169811320755,0.6059943994927737,7,13,0,20
+Compound Gaussian 20 dB + 0.5,Compound,Gaussian,20.0,0.5,A+C_Optimized,0.4,0.0,0.6,True,0.65,0.5882352941176471,1.0,0.7407407407407407,0.6230317057341587,6,14,0,20
+Compound Gaussian 20 dB + 0.5,Compound,Gaussian,20.0,0.5,B+C_Initial,0.0,0.5,0.5,True,0.625,0.5757575757575758,0.95,0.7169811320754716,0.6183408453976788,6,14,1,19
+Compound Gaussian 20 dB + 0.5,Compound,Gaussian,20.0,0.5,B+C_Optimized,0.0,0.45,0.55,True,0.6,0.5555555555555556,1.0,0.7142857142857143,0.6197025887737377,4,16,0,20
+Compound Gaussian 20 dB + 0.5,Compound,Gaussian,20.0,0.5,ABC_Initial,0.25,0.25,0.5,True,0.65,0.5882352941176471,1.0,0.7407407407407407,0.6054327211602699,6,14,0,20
+Compound Gaussian 20 dB + 0.5,Compound,Gaussian,20.0,0.5,ABC_Optimized,0.0,0.45,0.55,True,0.6,0.5555555555555556,1.0,0.7142857142857143,0.6197025887737377,4,16,0,20
+Compound Gaussian 10 dB + 0.3,Compound,Gaussian,10.0,0.3,A+C_Initial,0.5,0.0,0.5,True,0.5,0.5,1.0,0.6666666666666666,0.7336709558021757,0,20,0,20
+Compound Gaussian 10 dB + 0.3,Compound,Gaussian,10.0,0.3,A+C_Optimized,0.4,0.0,0.6,True,0.5,0.5,1.0,0.6666666666666666,0.7928763820777119,0,20,0,20
+Compound Gaussian 10 dB + 0.3,Compound,Gaussian,10.0,0.3,B+C_Initial,0.0,0.5,0.5,True,0.6,0.5555555555555556,1.0,0.7142857142857143,0.6931833298476853,4,16,0,20
+Compound Gaussian 10 dB + 0.3,Compound,Gaussian,10.0,0.3,B+C_Optimized,0.0,0.45,0.55,True,0.575,0.5405405405405406,1.0,0.7017543859649122,0.7103836745879559,3,17,0,20
+Compound Gaussian 10 dB + 0.3,Compound,Gaussian,10.0,0.3,ABC_Initial,0.25,0.25,0.5,True,0.5,0.5,1.0,0.6666666666666666,0.6996513898790078,0,20,0,20
+Compound Gaussian 10 dB + 0.3,Compound,Gaussian,10.0,0.3,ABC_Optimized,0.0,0.45,0.55,True,0.575,0.5405405405405406,1.0,0.7017543859649122,0.7103836745879559,3,17,0,20
+Compound Gaussian 0 dB + 0.15,Compound,Gaussian,0.0,0.15,A+C_Initial,0.5,0.0,0.5,True,0.5,0.5,1.0,0.6666666666666666,0.7629379860732787,0,20,0,20
+Compound Gaussian 0 dB + 0.15,Compound,Gaussian,0.0,0.15,A+C_Optimized,0.4,0.0,0.6,True,0.5,0.5,1.0,0.6666666666666666,0.8360492668482842,0,20,0,20
+Compound Gaussian 0 dB + 0.15,Compound,Gaussian,0.0,0.15,B+C_Initial,0.0,0.5,0.5,True,0.55,0.5263157894736842,1.0,0.6896551724137931,0.6887842702067546,2,18,0,20
+Compound Gaussian 0 dB + 0.15,Compound,Gaussian,0.0,0.15,B+C_Optimized,0.0,0.45,0.55,True,0.5,0.5,1.0,0.6666666666666666,0.6971439980492562,0,20,0,20
+Compound Gaussian 0 dB + 0.15,Compound,Gaussian,0.0,0.15,ABC_Initial,0.25,0.25,0.5,True,0.5,0.5,1.0,0.6666666666666666,0.7009265856162114,0,20,0,20
+Compound Gaussian 0 dB + 0.15,Compound,Gaussian,0.0,0.15,ABC_Optimized,0.0,0.45,0.55,True,0.5,0.5,1.0,0.6666666666666666,0.6971439980492562,0,20,0,20

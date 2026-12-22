@@ -1,0 +1,164 @@
+﻿video_id,window,noise_type,target_snr_db,actual_snr_db,noise_file,silent_window
+normal/Rain_in_OfficeMax_parking_lot.webm,0,Gaussian,20,20.000000003629587,Gaussian white noise,False
+normal/NYC_Subway_train_of_R68_cars.webm,0,Gaussian,20,19.999999989904524,Gaussian white noise,False
+normal/NYC_Subway_train_of_R68_cars.webm,1,Gaussian,20,20.00000000301589,Gaussian white noise,False
+normal/NYC_Subway_train_of_R68_cars.webm,2,Gaussian,20,20.00000001532756,Gaussian white noise,False
+normal/NYC_Subway_train_of_R68_cars.webm,3,Gaussian,20,19.999999994790837,Gaussian white noise,False
+normal/Traffic_flow_in_front_of_UI_.webm,0,Gaussian,20,20.000000006707737,Gaussian white noise,False
+normal/Traffic_flow_in_front_of_UI_.webm,1,Gaussian,20,19.999999991771467,Gaussian white noise,False
+normal/Traffic_flow_in_front_of_UI_.webm,2,Gaussian,20,19.999999992380346,Gaussian white noise,False
+normal/Traffic_flow_in_front_of_UI_.webm,3,Gaussian,20,19.999999997004092,Gaussian white noise,False
+normal/PAX_2008_opening_day_line.webm,0,Gaussian,20,19.999999999892324,Gaussian white noise,False
+normal/PAX_2008_opening_day_line.webm,1,Gaussian,20,20.000000000516486,Gaussian white noise,False
+normal/PAX_2008_opening_day_line.webm,2,Gaussian,20,19.999999994832635,Gaussian white noise,False
+normal/PAX_2008_opening_day_line.webm,3,Gaussian,20,20.000000007684314,Gaussian white noise,False
+normal/PAX_2008_opening_day_line.webm,4,Gaussian,20,20.000000001168043,Gaussian white noise,False
+normal/Thier-Galerie_Dortmund_-_Rolltreppen_2017.webm,0,Gaussian,20,19.999999998306805,Gaussian white noise,False
+normal/Thier-Galerie_Dortmund_-_Rolltreppen_2017.webm,1,Gaussian,20,19.999999990664474,Gaussian white noise,False
+normal/Thier-Galerie_Dortmund_-_Rolltreppen_2017.webm,2,Gaussian,20,19.999999983655417,Gaussian white noise,False
+normal/Thier-Galerie_Dortmund_-_Rolltreppen_2017.webm,3,Gaussian,20,20.000000002207226,Gaussian white noise,False
+normal/Thier-Galerie_Dortmund_-_Rolltreppen_2017.webm,4,Gaussian,20,20.00000000674426,Gaussian white noise,False
+normal/Moving_Train.webm,0,Gaussian,20,19.99999999160603,Gaussian white noise,False
+normal/Moving_Train.webm,1,Gaussian,20,19.999999994278046,Gaussian white noise,False
+normal/Moving_Train.webm,2,Gaussian,20,19.99999999265668,Gaussian white noise,False
+normal/Moving_Train.webm,3,Gaussian,20,19.999999998981213,Gaussian white noise,False
+normal/Moving_Train.webm,4,Gaussian,20,19.99999999654882,Gaussian white noise,False
+normal/Grand_Fountain_Warsaw_gn1.webm,0,Gaussian,20,20.000000013108185,Gaussian white noise,False
+normal/Grand_Fountain_Warsaw_gn1.webm,1,Gaussian,20,19.999999988008085,Gaussian white noise,False
+normal/Grand_Fountain_Warsaw_gn1.webm,2,Gaussian,20,19.99999998859217,Gaussian white noise,False
+normal/Grand_Fountain_Warsaw_gn1.webm,3,Gaussian,20,19.99999999890788,Gaussian white noise,False
+normal/Grand_Fountain_Warsaw_gn1.webm,4,Gaussian,20,19.999999983562056,Gaussian white noise,False
+fire/R0010053.MP4,0,Gaussian,20,20.000000005070397,Gaussian white noise,False
+fire/R0010053.MP4,1,Gaussian,20,20.00000000861329,Gaussian white noise,False
+fire/R0010053.MP4,2,Gaussian,20,20.000000018683934,Gaussian white noise,False
+fire/R0010053.MP4,3,Gaussian,20,20.000000008023626,Gaussian white noise,False
+fire/GOPR8359 (2).MP4,0,Gaussian,20,19.99999998727878,Gaussian white noise,False
+fire/GOPR8359 (2).MP4,1,Gaussian,20,19.999999982861258,Gaussian white noise,False
+fire/GOPR8359 (2).MP4,2,Gaussian,20,20.000000005950476,Gaussian white noise,False
+normal/Water_birds_56.webm,0,Gaussian,20,19.999999997205848,Gaussian white noise,False
+normal/Water_birds_56.webm,1,Gaussian,20,19.99999999506659,Gaussian white noise,False
+normal/Water_birds_56.webm,2,Gaussian,20,20.0000000207499,Gaussian white noise,False
+normal/Water_birds_56.webm,3,Gaussian,20,20.00000000653057,Gaussian white noise,False
+normal/Water_birds_56.webm,4,Gaussian,20,19.99999998135807,Gaussian white noise,False
+fire/R0010047 (1).MP4,0,Gaussian,20,19.999999982909827,Gaussian white noise,False
+fire/R0010047 (1).MP4,1,Gaussian,20,20.000000004961645,Gaussian white noise,False
+fire/R0010047 (1).MP4,2,Gaussian,20,19.99999999842565,Gaussian white noise,False
+fire/R0010047 (1).MP4,3,Gaussian,20,20.000000001789076,Gaussian white noise,False
+fire/DJI_0554.MP4,0,Gaussian,20,20.000000007055426,Gaussian white noise,False
+fire/DJI_0554.MP4,1,Gaussian,20,19.999999991422644,Gaussian white noise,False
+fire/DJI_0554.MP4,2,Gaussian,20,20.000000008179345,Gaussian white noise,False
+"fire/24-02-2023_Warszawa_pożar_na_Kabatach,_13.webm",0,Gaussian,20,20.000000016834743,Gaussian white noise,False
+"fire/24-02-2023_Warszawa_pożar_na_Kabatach,_13.webm",1,Gaussian,20,20.00000000160131,Gaussian white noise,False
+"fire/24-02-2023_Warszawa_pożar_na_Kabatach,_13.webm",2,Gaussian,20,20.00000000753198,Gaussian white noise,False
+"fire/24-02-2023_Warszawa_pożar_na_Kabatach,_13.webm",3,Gaussian,20,19.9999999919107,Gaussian white noise,False
+"fire/24-02-2023_Warszawa_pożar_na_Kabatach,_13.webm",4,Gaussian,20,19.999999982790793,Gaussian white noise,False
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,0,Gaussian,20,19.999999992114873,Gaussian white noise,False
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,1,Gaussian,20,20.00000000291678,Gaussian white noise,False
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,2,Gaussian,20,20.00000000369389,Gaussian white noise,False
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,3,Gaussian,20,19.99999998529023,Gaussian white noise,False
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,4,Gaussian,20,19.999999997834575,Gaussian white noise,False
+normal/Soundscape_of_kitchen_fan.webm,0,Gaussian,20,19.999999993502186,Gaussian white noise,False
+normal/Soundscape_of_kitchen_fan.webm,1,Gaussian,20,20.00000001739197,Gaussian white noise,False
+normal/Soundscape_of_kitchen_fan.webm,2,Gaussian,20,20.00000000861217,Gaussian white noise,False
+normal/Soundscape_of_kitchen_fan.webm,3,Gaussian,20,20.000000007896297,Gaussian white noise,False
+normal/Soundscape_of_kitchen_fan.webm,4,Gaussian,20,20.00000001161354,Gaussian white noise,False
+normal/European_robin_singing_in_reeds_02.webm,0,Gaussian,20,19.999999997930054,Gaussian white noise,False
+normal/European_robin_singing_in_reeds_02.webm,1,Gaussian,20,19.999999999972825,Gaussian white noise,False
+normal/European_robin_singing_in_reeds_02.webm,2,Gaussian,20,20.000000008676253,Gaussian white noise,False
+normal/European_robin_singing_in_reeds_02.webm,3,Gaussian,20,20.000000005658187,Gaussian white noise,False
+normal/European_robin_singing_in_reeds_02.webm,4,Gaussian,20,19.999999995298616,Gaussian white noise,False
+normal/In_a_street_eatery_(Mazar-I-Sharif).webm,0,Gaussian,20,20.000000012340728,Gaussian white noise,False
+normal/In_a_street_eatery_(Mazar-I-Sharif).webm,1,Gaussian,20,19.99999999255341,Gaussian white noise,False
+normal/In_a_street_eatery_(Mazar-I-Sharif).webm,2,Gaussian,20,19.99999998279996,Gaussian white noise,False
+normal/In_a_street_eatery_(Mazar-I-Sharif).webm,3,Gaussian,20,19.99999998500715,Gaussian white noise,False
+fire/R0010031.MP4,0,Gaussian,20,19.999999986362607,Gaussian white noise,False
+fire/R0010031.MP4,1,Gaussian,20,20.000000002001915,Gaussian white noise,False
+fire/R0010031.MP4,2,Gaussian,20,20.000000011940955,Gaussian white noise,False
+fire/R0010031.MP4,3,Gaussian,20,19.99999999973146,Gaussian white noise,False
+normal/Washing_machine_120fps.webm,0,Gaussian,20,19.999999994978992,Gaussian white noise,False
+normal/Washing_machine_120fps.webm,1,Gaussian,20,20.00000000616857,Gaussian white noise,False
+normal/Washing_machine_120fps.webm,2,Gaussian,20,20.00000000370076,Gaussian white noise,False
+normal/Washing_machine_120fps.webm,3,Gaussian,20,19.9999999989914,Gaussian white noise,False
+normal/Washing_machine_120fps.webm,4,Gaussian,20,20.000000005592252,Gaussian white noise,False
+fire/02815 (2).MTS,0,Gaussian,20,19.999999993958017,Gaussian white noise,False
+fire/R0010050 (1).MP4,0,Gaussian,20,19.999999996239186,Gaussian white noise,False
+fire/R0010050 (1).MP4,1,Gaussian,20,19.999999987012863,Gaussian white noise,False
+fire/R0010050 (1).MP4,2,Gaussian,20,20.000000010764182,Gaussian white noise,False
+fire/R0010050 (1).MP4,3,Gaussian,20,20.000000016065073,Gaussian white noise,False
+fire/DJI_0962.MP4,0,Gaussian,20,19.999999994538257,Gaussian white noise,False
+fire/DJI_0962.MP4,1,Gaussian,20,20.0000000081629,Gaussian white noise,False
+fire/DJI_0962.MP4,2,Gaussian,20,19.999999994858484,Gaussian white noise,False
+fire/DJI_0962.MP4,3,Gaussian,20,20.00000000071449,Gaussian white noise,False
+fire/DJI_0940.MP4,0,Gaussian,20,20.000000015907347,Gaussian white noise,False
+fire/DJI_0940.MP4,1,Gaussian,20,19.99999999503216,Gaussian white noise,False
+normal/Robot_vacuum_cleaner_-_Japan_-_2024_June_24.webm,0,Gaussian,20,20.000000005424198,Gaussian white noise,False
+normal/Robot_vacuum_cleaner_-_Japan_-_2024_June_24.webm,1,Gaussian,20,20.000000015717806,Gaussian white noise,False
+normal/Robot_vacuum_cleaner_-_Japan_-_2024_June_24.webm,2,Gaussian,20,20.000000007991503,Gaussian white noise,False
+normal/Robot_vacuum_cleaner_-_Japan_-_2024_June_24.webm,3,Gaussian,20,19.999999993072585,Gaussian white noise,False
+normal/Robot_vacuum_cleaner_-_Japan_-_2024_June_24.webm,4,Gaussian,20,19.999999988486625,Gaussian white noise,False
+normal/Industrial_vacuum_cleaner_in_operation.webm,0,Gaussian,20,19.999999994691184,Gaussian white noise,False
+normal/Industrial_vacuum_cleaner_in_operation.webm,1,Gaussian,20,20.000000014702344,Gaussian white noise,False
+normal/Industrial_vacuum_cleaner_in_operation.webm,2,Gaussian,20,19.99999999018579,Gaussian white noise,False
+normal/Industrial_vacuum_cleaner_in_operation.webm,3,Gaussian,20,20.000000000600654,Gaussian white noise,False
+normal/Industrial_vacuum_cleaner_in_operation.webm,4,Gaussian,20,19.999999991125893,Gaussian white noise,False
+fire/R0010048 (1).MP4,0,Gaussian,20,20.00000000428528,Gaussian white noise,False
+fire/R0010048 (1).MP4,1,Gaussian,20,19.999999994277985,Gaussian white noise,False
+fire/R0010048 (1).MP4,2,Gaussian,20,19.999999997137824,Gaussian white noise,False
+fire/R0010048 (1).MP4,3,Gaussian,20,19.999999985954954,Gaussian white noise,False
+fire/GOPR9146 (2).MP4,0,Gaussian,20,19.99999999688336,Gaussian white noise,False
+fire/GOPR9146 (2).MP4,1,Gaussian,20,20.000000010972908,Gaussian white noise,False
+fire/GOPR9146 (2).MP4,2,Gaussian,20,19.999999991422143,Gaussian white noise,False
+fire/GOPR9146 (2).MP4,3,Gaussian,20,20.000000001796472,Gaussian white noise,False
+fire/GOPR9146 (2).MP4,4,Gaussian,20,20.00000000718781,Gaussian white noise,False
+fire/00236.MTS,0,Gaussian,20,20.000000010372364,Gaussian white noise,False
+fire/00236.MTS,1,Gaussian,20,20.000000003608648,Gaussian white noise,False
+fire/00236.MTS,2,Gaussian,20,20.0000000087485,Gaussian white noise,False
+fire/DJI_0037.MP4,0,Gaussian,20,19.999999996925375,Gaussian white noise,False
+fire/DJI_0037.MP4,1,Gaussian,20,20.000000009940425,Gaussian white noise,False
+fire/GOPR8363 (2).MP4,0,Gaussian,20,19.999999969075155,Gaussian white noise,False
+fire/GOPR8363 (2).MP4,1,Gaussian,20,20.00000000442796,Gaussian white noise,False
+fire/GOPR8363 (2).MP4,2,Gaussian,20,20.00000001460323,Gaussian white noise,False
+fire/GOPR8363 (2).MP4,3,Gaussian,20,19.999999991288217,Gaussian white noise,False
+fire/GOPR8363 (2).MP4,4,Gaussian,20,19.999999993620314,Gaussian white noise,False
+fire/R0010048.MP4,0,Gaussian,20,19.999999996467608,Gaussian white noise,False
+fire/R0010048.MP4,1,Gaussian,20,19.999999988584417,Gaussian white noise,False
+fire/R0010048.MP4,2,Gaussian,20,19.999999982245523,Gaussian white noise,False
+fire/R0010048.MP4,3,Gaussian,20,19.99999999154301,Gaussian white noise,False
+normal/Escalator_in_Yumeshima_station.webm,0,Gaussian,20,19.999999995681172,Gaussian white noise,False
+normal/Escalator_in_Yumeshima_station.webm,1,Gaussian,20,20.000000001603627,Gaussian white noise,False
+normal/Escalator_in_Yumeshima_station.webm,2,Gaussian,20,19.99999999862808,Gaussian white noise,False
+normal/Soundscapes_of_Stockholm_(4)_-_street.webm,0,Gaussian,20,20.000000011550828,Gaussian white noise,False
+normal/Soundscapes_of_Stockholm_(4)_-_street.webm,1,Gaussian,20,19.999999977688606,Gaussian white noise,False
+normal/Soundscapes_of_Stockholm_(4)_-_street.webm,2,Gaussian,20,20.00000000424719,Gaussian white noise,False
+normal/Soundscapes_of_Stockholm_(4)_-_street.webm,3,Gaussian,20,20.00000000536545,Gaussian white noise,False
+normal/Soundscapes_of_Stockholm_(4)_-_street.webm,4,Gaussian,20,20.00000000816027,Gaussian white noise,False
+fire/02814 (2).MTS,0,Gaussian,20,19.999999992032716,Gaussian white noise,False
+fire/02814 (2).MTS,1,Gaussian,20,20.00000000425175,Gaussian white noise,False
+fire/02814 (2).MTS,2,Gaussian,20,20.000000009740774,Gaussian white noise,False
+normal/testneg02.808.avi,0,Gaussian,20,20.00000001855481,Gaussian white noise,False
+normal/testneg02.808.avi,1,Gaussian,20,19.999999995197157,Gaussian white noise,False
+normal/testneg02.808.avi,2,Gaussian,20,19.999999990459408,Gaussian white noise,False
+normal/testneg02.808.avi,3,Gaussian,20,20.00000001012716,Gaussian white noise,False
+normal/testneg02.808.avi,4,Gaussian,20,19.999999986511284,Gaussian white noise,False
+fire/GOPR8356 (2).MP4,0,Gaussian,20,20.000000014829453,Gaussian white noise,False
+fire/GOPR8356 (2).MP4,1,Gaussian,20,20.000000011272938,Gaussian white noise,False
+normal/Escalator_video.webm,0,Gaussian,20,19.999999996576697,Gaussian white noise,False
+normal/Escalator_video.webm,1,Gaussian,20,20.000000009919802,Gaussian white noise,False
+normal/Escalator_video.webm,2,Gaussian,20,20.000000001077254,Gaussian white noise,False
+normal/Escalator_video.webm,3,Gaussian,20,19.999999995904044,Gaussian white noise,False
+normal/Escalator_video.webm,4,Gaussian,20,20.000000004987196,Gaussian white noise,False
+fire/GOPR9145 (2).MP4,0,Gaussian,20,20.000000006516338,Gaussian white noise,False
+fire/GOPR9145 (2).MP4,1,Gaussian,20,19.999999996319993,Gaussian white noise,False
+fire/GOPR9145 (2).MP4,2,Gaussian,20,20.000000006232625,Gaussian white noise,False
+fire/GOPR9145 (2).MP4,3,Gaussian,20,19.999999997397843,Gaussian white noise,False
+fire/GOPR9145 (2).MP4,4,Gaussian,20,19.99999998224991,Gaussian white noise,False
+fire/GOPR8562.MP4,0,Gaussian,20,19.999999996653457,Gaussian white noise,False
+fire/GOPR8562.MP4,1,Gaussian,20,20.00000001234255,Gaussian white noise,False
+fire/GOPR8562.MP4,2,Gaussian,20,20.00000001566462,Gaussian white noise,False
+fire/GOPR8562.MP4,3,Gaussian,20,20.000000008582262,Gaussian white noise,False
+fire/GOPR8562.MP4,4,Gaussian,20,19.99999999561026,Gaussian white noise,False
+normal/Parts_washer.webm,0,Gaussian,20,20.00000001057611,Gaussian white noise,False
+normal/Parts_washer.webm,1,Gaussian,20,20.000000003899846,Gaussian white noise,False
+normal/Parts_washer.webm,2,Gaussian,20,19.999999977470107,Gaussian white noise,False
+normal/Parts_washer.webm,3,Gaussian,20,19.999999994792937,Gaussian white noise,False
+normal/Parts_washer.webm,4,Gaussian,20,19.999999992690082,Gaussian white noise,False
