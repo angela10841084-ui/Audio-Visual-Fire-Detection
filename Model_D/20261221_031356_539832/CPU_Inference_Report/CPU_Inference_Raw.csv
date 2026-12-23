@@ -1,0 +1,721 @@
+﻿Video_ID,Model,Inference_ms
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+C,82.42840200000501
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model C,87.12457199999335
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+B+C,89.10406599989074
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,B+C,78.11352900012025
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model B,13.153864000059912
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model A,4.525212999851647
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model C,65.72636600003534
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,B+C,80.18941399996038
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model A,4.202658999929554
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model B,12.236389000008785
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+C,66.81760000014947
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+B+C,81.47075500005485
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+B+C,80.37182599991866
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,B+C,74.37978600000861
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model C,63.67945400006647
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+C,70.62212300002102
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model A,4.070346999924368
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model B,12.48171099996398
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,B+C,85.2718050000476
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model A,4.908789999944929
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model C,68.16703499998766
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+C,96.53357400020468
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+B+C,80.09788000003937
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model B,12.63864099996681
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+B+C,82.58660699993925
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model A,4.723904000002221
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,B+C,77.73778299997502
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model C,62.306572000125016
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+C,70.76375499991627
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model B,13.241383000149654
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model B,17.59707399992294
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model A,4.035365999925489
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+B+C,80.22455800005446
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,B+C,77.4118400001953
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+C,68.47609600004034
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model C,67.79323899991141
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+B+C,81.47526899983859
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+C,68.12289000004057
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model C,64.33854400006567
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model B,12.407691999896997
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model A,5.474036999885357
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,B+C,98.41427299988936
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model C,63.65446600011637
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model B,14.205756000137626
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model A,4.116853999903469
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+C,67.82553200014263
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,B+C,80.49403600011829
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+B+C,80.00740900001801
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+B+C,84.05071400011366
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model C,62.91817200008154
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model B,12.99623599993538
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+C,65.9638580000319
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,B+C,76.79278000000522
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model A,4.172357000015836
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model B,12.44574400016063
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,B+C,76.80094300008022
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+B+C,82.7081370000542
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+C,66.26929899994138
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model C,70.6874830000288
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model A,4.960941000035746
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,B+C,93.61066199994639
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model A,4.180010000027323
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model B,12.753265999890573
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model C,65.97732999989603
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+B+C,78.54155899985926
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+C,68.7570949999099
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+B+C,80.516063999994
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,B+C,76.77429900013522
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+C,69.43739300004381
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model C,67.07132699989415
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model A,4.2103449998194264
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model B,12.64411200008908
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model A,4.180748999942807
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model C,66.67377100006888
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+C,68.21168900000885
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+B+C,78.77708999990318
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,B+C,75.35819000008814
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model B,12.193320999813295
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+C,74.87579300004654
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model A,4.390178999983618
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+B+C,88.78827700004877
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,B+C,84.27773199991861
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model C,62.23550599997907
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model B,12.500894999902812
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model B,11.46889899996495
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+C,72.27327900000091
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model A,4.287394999892058
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model C,69.36702399980277
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,B+C,80.00372900005459
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+B+C,82.26578600010725
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,B+C,76.79290999999466
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model C,67.64966000014283
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+C,71.75851900001362
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model B,13.054125000053318
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model A,4.059171999870159
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+B+C,83.6979230000452
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model A,4.41198099997564
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+B+C,90.2567180000915
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,B+C,99.60138499991444
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model B,20.377757999995083
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+C,124.42094599987286
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model C,114.16195600008905
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,B+C,131.8523989998539
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+C,105.21215600010692
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model C,104.58750099996905
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model A,5.423411000037959
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model B,18.02944800010664
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+B+C,137.10082000011425
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model A,5.675670999835347
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model B,16.842999000118652
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model C,120.25081899992074
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+C,110.93248999986827
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,B+C,139.92970300000707
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+B+C,135.03852100006952
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model B,17.47292799996103
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model A,5.473678000043947
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+B+C,134.9177269999018
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,B+C,127.41010800004915
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,A+C,116.38453900013701
+normal/An_East_Rail_Line_train_about_to_enter_Tai_Wai_Station_202002262145.webm,Model C,105.90544600017893
+normal/Escalator_in_Yumeshima_station.webm,Model B,19.51153400000294
+normal/Escalator_in_Yumeshima_station.webm,A+B+C,133.83956000006947
+normal/Escalator_in_Yumeshima_station.webm,A+C,113.29203700006474
+normal/Escalator_in_Yumeshima_station.webm,Model C,110.78796900005727
+normal/Escalator_in_Yumeshima_station.webm,Model A,5.346645000145145
+normal/Escalator_in_Yumeshima_station.webm,B+C,125.52982499983045
+normal/Escalator_in_Yumeshima_station.webm,Model C,106.47099399989202
+normal/Escalator_in_Yumeshima_station.webm,Model A,5.492133000188915
+normal/Escalator_in_Yumeshima_station.webm,A+C,111.86378200000036
+normal/Escalator_in_Yumeshima_station.webm,B+C,126.34636300003876
+normal/Escalator_in_Yumeshima_station.webm,A+B+C,130.10988099995302
+normal/Escalator_in_Yumeshima_station.webm,Model B,18.619252999997116
+normal/Escalator_in_Yumeshima_station.webm,A+B+C,141.134964999992
+normal/Escalator_in_Yumeshima_station.webm,Model C,111.42423000001145
+normal/Escalator_in_Yumeshima_station.webm,B+C,131.76003700004912
+normal/Escalator_in_Yumeshima_station.webm,Model B,17.649224000024333
+normal/Escalator_in_Yumeshima_station.webm,A+C,125.29339699995035
+normal/Escalator_in_Yumeshima_station.webm,Model A,5.977431000019351
+normal/Escalator_in_Yumeshima_station.webm,Model A,6.487687999879199
+normal/Escalator_in_Yumeshima_station.webm,Model C,106.91263600006096
+normal/Escalator_in_Yumeshima_station.webm,A+C,113.16263599997001
+normal/Escalator_in_Yumeshima_station.webm,Model B,18.48458699987532
+normal/Escalator_in_Yumeshima_station.webm,A+B+C,131.71310400002767
+normal/Escalator_in_Yumeshima_station.webm,B+C,124.5985099999416
+normal/Escalator_in_Yumeshima_station.webm,A+B+C,137.01385699982893
+normal/Escalator_in_Yumeshima_station.webm,Model A,5.422569999836924
+normal/Escalator_in_Yumeshima_station.webm,Model C,108.58749900012299
+normal/Escalator_in_Yumeshima_station.webm,A+C,113.64019699999517
+normal/Escalator_in_Yumeshima_station.webm,Model B,17.906357999891043
+normal/Escalator_in_Yumeshima_station.webm,B+C,124.72487399986676
+normal/Escalator_in_Yumeshima_station.webm,B+C,136.48257999989255
+normal/Escalator_in_Yumeshima_station.webm,Model A,7.1648409998488205
+normal/Escalator_in_Yumeshima_station.webm,Model B,17.91233500011913
+normal/Escalator_in_Yumeshima_station.webm,Model C,95.28561999991325
+normal/Escalator_in_Yumeshima_station.webm,A+C,97.97205299992129
+normal/Escalator_in_Yumeshima_station.webm,A+B+C,138.07105299997602
+normal/Escalator_in_Yumeshima_station.webm,Model B,18.045235000045068
+normal/Escalator_in_Yumeshima_station.webm,A+C,121.24059899997519
+normal/Escalator_in_Yumeshima_station.webm,A+B+C,125.362191000022
+normal/Escalator_in_Yumeshima_station.webm,Model A,5.274355999972613
+normal/Escalator_in_Yumeshima_station.webm,B+C,137.42556799979866
+normal/Escalator_in_Yumeshima_station.webm,Model C,112.51673199990364
+normal/Escalator_in_Yumeshima_station.webm,A+B+C,134.94806899984724
+normal/Escalator_in_Yumeshima_station.webm,B+C,77.64766800005418
+normal/Escalator_in_Yumeshima_station.webm,Model C,66.50628400007008
+normal/Escalator_in_Yumeshima_station.webm,Model A,4.608977999851049
+normal/Escalator_in_Yumeshima_station.webm,A+C,70.81651899989083
+normal/Escalator_in_Yumeshima_station.webm,Model B,13.83495100003529
+normal/Escalator_in_Yumeshima_station.webm,A+C,69.0251599999101
+normal/Escalator_in_Yumeshima_station.webm,Model A,4.4892189998790855
+normal/Escalator_in_Yumeshima_station.webm,A+B+C,86.50111799988736
+normal/Escalator_in_Yumeshima_station.webm,Model B,15.600520999896617
+normal/Escalator_in_Yumeshima_station.webm,Model C,67.62623000008716
+normal/Escalator_in_Yumeshima_station.webm,B+C,77.63431099988338
+normal/Escalator_in_Yumeshima_station.webm,A+C,69.41882000000987
+normal/Escalator_in_Yumeshima_station.webm,Model C,69.24662500000522
+normal/Escalator_in_Yumeshima_station.webm,A+B+C,79.080494000209
+normal/Escalator_in_Yumeshima_station.webm,Model B,11.751334999871688
+normal/Escalator_in_Yumeshima_station.webm,Model A,3.9492660000632895
+normal/Escalator_in_Yumeshima_station.webm,B+C,78.3262250001826
+normal/Escalator_in_Yumeshima_station.webm,A+B+C,80.70049699995252
+normal/Escalator_in_Yumeshima_station.webm,Model A,4.384401999914189
+normal/Escalator_in_Yumeshima_station.webm,A+C,75.28214499984642
+normal/Escalator_in_Yumeshima_station.webm,Model B,15.905067000176132
+normal/Escalator_in_Yumeshima_station.webm,Model C,61.61900600000081
+normal/Escalator_in_Yumeshima_station.webm,B+C,77.82836900014445
+normal/Escalator_in_Yumeshima_station.webm,A+C,68.99031500006458
+normal/Escalator_in_Yumeshima_station.webm,Model C,64.8478680000153
+normal/Escalator_in_Yumeshima_station.webm,Model B,12.026718000015535
+normal/Escalator_in_Yumeshima_station.webm,B+C,79.99848500003282
+normal/Escalator_in_Yumeshima_station.webm,Model A,4.060090999928434
+normal/Escalator_in_Yumeshima_station.webm,A+B+C,80.45801000002939
+normal/Escalator_in_Yumeshima_station.webm,A+B+C,82.09890599982828
+normal/Escalator_in_Yumeshima_station.webm,Model B,12.180779000118491
+normal/Escalator_in_Yumeshima_station.webm,A+C,66.71553599994695
+normal/Escalator_in_Yumeshima_station.webm,Model A,4.2682649998369016
+normal/Escalator_in_Yumeshima_station.webm,Model C,68.01593800014416
+normal/Escalator_in_Yumeshima_station.webm,B+C,79.71208499998284
+normal/Escalator_in_Yumeshima_station.webm,Model C,67.1844770001826
+normal/Escalator_in_Yumeshima_station.webm,Model B,12.16119500008972
+normal/Escalator_in_Yumeshima_station.webm,B+C,72.58868300004906
+normal/Escalator_in_Yumeshima_station.webm,Model A,3.813622000052419
+normal/Escalator_in_Yumeshima_station.webm,A+C,67.70483399986915
+normal/Escalator_in_Yumeshima_station.webm,A+B+C,97.01547899999241
+normal/Escalator_in_Yumeshima_station.webm,Model C,65.00452600016615
+normal/Escalator_in_Yumeshima_station.webm,A+B+C,78.50550100010878
+normal/Escalator_in_Yumeshima_station.webm,Model B,12.269489000118483
+normal/Escalator_in_Yumeshima_station.webm,B+C,74.69624399982422
+normal/Escalator_in_Yumeshima_station.webm,A+C,72.71127500007424
+normal/Escalator_in_Yumeshima_station.webm,Model A,4.087999000148557
+normal/Escalator_in_Yumeshima_station.webm,Model A,3.928226999960316
+normal/Escalator_in_Yumeshima_station.webm,Model C,66.64377200013405
+normal/Escalator_in_Yumeshima_station.webm,A+C,69.35095700009697
+normal/Escalator_in_Yumeshima_station.webm,A+B+C,79.01602099991578
+normal/Escalator_in_Yumeshima_station.webm,Model B,12.872426000058113
+normal/Escalator_in_Yumeshima_station.webm,B+C,77.19640499999514
+normal/Escalator_in_Yumeshima_station.webm,A+B+C,81.58651500002634
+normal/Escalator_in_Yumeshima_station.webm,Model A,4.283729000007952
+normal/Escalator_in_Yumeshima_station.webm,B+C,80.76245100005508
+normal/Escalator_in_Yumeshima_station.webm,Model B,13.564673000018956
+normal/Escalator_in_Yumeshima_station.webm,Model C,65.31164600005468
+normal/Escalator_in_Yumeshima_station.webm,A+C,67.50852100003613
+normal/Escalator_in_Yumeshima_station.webm,Model A,4.226086999779
+normal/Escalator_in_Yumeshima_station.webm,B+C,100.2639849998559
+normal/Escalator_in_Yumeshima_station.webm,Model B,13.892954999846552
+normal/Escalator_in_Yumeshima_station.webm,A+B+C,83.21120400000837
+normal/Escalator_in_Yumeshima_station.webm,Model C,64.8903160001737
+normal/Escalator_in_Yumeshima_station.webm,A+C,71.82304499997372
+normal/Escalator_in_Yumeshima_station.webm,Model A,5.632673000036448
+normal/Escalator_in_Yumeshima_station.webm,B+C,80.38217500006795
+normal/Escalator_in_Yumeshima_station.webm,Model C,66.33737200013456
+normal/Escalator_in_Yumeshima_station.webm,Model B,12.372752999908698
+normal/Escalator_in_Yumeshima_station.webm,A+C,66.53198899994095
+normal/Escalator_in_Yumeshima_station.webm,A+B+C,79.93838299989875
+normal/Escalator_in_Yumeshima_station.webm,Model C,63.21577900007469
+normal/Escalator_in_Yumeshima_station.webm,A+C,70.61963900014234
+normal/Escalator_in_Yumeshima_station.webm,Model B,14.655793999963862
+normal/Escalator_in_Yumeshima_station.webm,B+C,78.5489879999659
+normal/Escalator_in_Yumeshima_station.webm,A+B+C,83.75921499987271
+normal/Escalator_in_Yumeshima_station.webm,Model A,4.58168599993769
+normal/Escalator_video.webm,A+B+C,85.14932599996428
+normal/Escalator_video.webm,Model A,4.29183500000363
+normal/Escalator_video.webm,Model B,12.916537000137396
+normal/Escalator_video.webm,Model C,84.80655600010323
+normal/Escalator_video.webm,B+C,73.80400600004577
+normal/Escalator_video.webm,A+C,68.17414200008898
+normal/Escalator_video.webm,Model A,6.052361999991263
+normal/Escalator_video.webm,A+C,71.06745099986256
+normal/Escalator_video.webm,B+C,81.6323049998573
+normal/Escalator_video.webm,Model B,12.711342999864428
+normal/Escalator_video.webm,A+B+C,82.13698100007605
+normal/Escalator_video.webm,Model C,66.29370600012408
+normal/Escalator_video.webm,B+C,76.1137829999825
+normal/Escalator_video.webm,Model C,63.42267500008347
+normal/Escalator_video.webm,A+C,70.5547810000553
+normal/Escalator_video.webm,A+B+C,82.80260599985922
+normal/Escalator_video.webm,Model B,12.726644999929704
+normal/Escalator_video.webm,Model A,4.272407000144085
+normal/Escalator_video.webm,A+B+C,85.81402499999058
+normal/Escalator_video.webm,Model B,12.711513999875024
+normal/Escalator_video.webm,A+C,71.07593799992173
+normal/Escalator_video.webm,B+C,97.30524900010096
+normal/Escalator_video.webm,Model A,4.874330999882659
+normal/Escalator_video.webm,Model C,70.29662200011444
+normal/Escalator_video.webm,A+B+C,89.38949200000934
+normal/Escalator_video.webm,Model C,64.32504300005348
+normal/Escalator_video.webm,Model B,14.974096999821995
+normal/Escalator_video.webm,Model A,4.9930200000289915
+normal/Escalator_video.webm,B+C,80.83806600006938
+normal/Escalator_video.webm,A+C,71.50161200002003
+normal/Escalator_video.webm,A+B+C,83.70275300012509
+normal/Escalator_video.webm,A+C,70.62760000007984
+normal/Escalator_video.webm,Model B,13.48327200003041
+normal/Escalator_video.webm,Model C,63.62432300011278
+normal/Escalator_video.webm,B+C,74.84351699986291
+normal/Escalator_video.webm,Model A,4.287056999828565
+normal/Escalator_video.webm,A+C,69.68690999997307
+normal/Escalator_video.webm,A+B+C,79.85641900017981
+normal/Escalator_video.webm,Model B,13.073789000145553
+normal/Escalator_video.webm,Model C,65.79151300002195
+normal/Escalator_video.webm,Model A,4.213552999999592
+normal/Escalator_video.webm,B+C,95.09095699991121
+normal/Escalator_video.webm,A+B+C,81.28304399997432
+normal/Escalator_video.webm,B+C,82.39605699986896
+normal/Escalator_video.webm,Model C,67.87099899997884
+normal/Escalator_video.webm,A+C,71.06114099997285
+normal/Escalator_video.webm,Model B,11.565606999965894
+normal/Escalator_video.webm,Model A,4.088547000037579
+normal/Escalator_video.webm,A+C,68.69225700006609
+normal/Escalator_video.webm,Model B,13.416417999906116
+normal/Escalator_video.webm,A+B+C,82.53855899988594
+normal/Escalator_video.webm,B+C,76.10039200017127
+normal/Escalator_video.webm,Model C,64.49253100004171
+normal/Escalator_video.webm,Model A,3.966649000176403
+normal/Escalator_video.webm,A+C,67.48399400021299
+normal/Escalator_video.webm,Model C,65.02872600003684
+normal/Escalator_video.webm,B+C,76.50861999991321
+normal/Escalator_video.webm,Model A,4.360271999985343
+normal/Escalator_video.webm,Model B,12.541620999854786
+normal/Escalator_video.webm,A+B+C,82.76768399991852
+normal/Escalator_video.webm,Model A,4.406498999969699
+normal/Escalator_video.webm,A+C,89.3164470001011
+normal/Escalator_video.webm,B+C,81.72492600010628
+normal/Escalator_video.webm,A+B+C,79.0108460000738
+normal/Escalator_video.webm,Model B,12.22796499996548
+normal/Escalator_video.webm,Model C,65.67391399994449
+normal/Escalator_video.webm,Model A,4.1073660001984535
+normal/Escalator_video.webm,Model B,11.323760000095717
+normal/Escalator_video.webm,A+C,71.23129600017819
+normal/Escalator_video.webm,Model C,64.25385800002914
+normal/Escalator_video.webm,B+C,76.79825500008519
+normal/Escalator_video.webm,A+B+C,83.15604600011284
+normal/Escalator_video.webm,Model C,66.71940100000029
+normal/Escalator_video.webm,Model B,12.583425000002535
+normal/Escalator_video.webm,B+C,76.1472629999389
+normal/Escalator_video.webm,A+B+C,78.45877099998688
+normal/Escalator_video.webm,A+C,70.79703599993081
+normal/Escalator_video.webm,Model A,4.241700999955356
+normal/Escalator_video.webm,B+C,78.74251600014759
+normal/Escalator_video.webm,Model C,72.48088500000449
+normal/Escalator_video.webm,A+C,79.4806270000663
+normal/Escalator_video.webm,A+B+C,82.77193100002478
+normal/Escalator_video.webm,Model A,4.1488019999178505
+normal/Escalator_video.webm,Model B,12.594246000162457
+normal/Escalator_video.webm,A+B+C,84.27160399992317
+normal/Escalator_video.webm,Model C,63.0673040000147
+normal/Escalator_video.webm,A+C,66.7193760000373
+normal/Escalator_video.webm,Model B,11.928774000125486
+normal/Escalator_video.webm,B+C,75.42090199990525
+normal/Escalator_video.webm,Model A,4.5061680000344495
+normal/Escalator_video.webm,A+B+C,88.84504899992862
+normal/Escalator_video.webm,B+C,95.24707799982934
+normal/Escalator_video.webm,A+C,70.7532970000102
+normal/Escalator_video.webm,Model B,12.447586000007504
+normal/Escalator_video.webm,Model C,66.73723299991252
+normal/Escalator_video.webm,Model A,3.873338999937914
+normal/Escalator_video.webm,A+C,69.5356900000661
+normal/Escalator_video.webm,A+B+C,80.18645600009222
+normal/Escalator_video.webm,Model C,75.39663000011387
+normal/Escalator_video.webm,Model A,7.711407999977382
+normal/Escalator_video.webm,B+C,79.81933400014896
+normal/Escalator_video.webm,Model B,12.217389999932493
+normal/Escalator_video.webm,Model A,4.176828999788995
+normal/Escalator_video.webm,A+C,73.93879599999309
+normal/Escalator_video.webm,Model C,65.58347300006062
+normal/Escalator_video.webm,Model B,13.610060999781126
+normal/Escalator_video.webm,B+C,79.00566200009962
+normal/Escalator_video.webm,A+B+C,85.71566599994185
+normal/Escalator_video.webm,A+B+C,81.9990819998111
+normal/Escalator_video.webm,A+C,70.51384399983363
+normal/Escalator_video.webm,Model A,6.877845999952115
+normal/Escalator_video.webm,Model B,19.120825000072728
+normal/Escalator_video.webm,B+C,127.8253359998871
+normal/Escalator_video.webm,Model C,113.18819600001007
+normal/Escalator_video.webm,Model A,6.460356000161482
+normal/Escalator_video.webm,B+C,123.72583800015491
+normal/Escalator_video.webm,A+C,119.00420100005249
+normal/Escalator_video.webm,A+B+C,125.75402799984658
+normal/Escalator_video.webm,Model B,17.006657000138148
+normal/Escalator_video.webm,Model C,113.1633539998802
+fire/00236.MTS,A+B+C,136.8945409999469
+fire/00236.MTS,Model B,18.221291000145357
+fire/00236.MTS,B+C,133.06905699982963
+fire/00236.MTS,A+C,121.94410600000083
+fire/00236.MTS,Model C,112.99340999994456
+fire/00236.MTS,Model A,5.249596000112433
+fire/00236.MTS,A+C,115.58942100009517
+fire/00236.MTS,A+B+C,131.6338710000764
+fire/00236.MTS,Model C,111.5473209999891
+fire/00236.MTS,Model A,6.277304999912303
+fire/00236.MTS,Model B,19.239954000113357
+fire/00236.MTS,B+C,133.86738599979253
+fire/00236.MTS,A+B+C,135.75246599998536
+fire/00236.MTS,Model C,104.61375199997747
+fire/00236.MTS,Model A,5.8655790001012065
+fire/00236.MTS,B+C,125.02239700006612
+fire/00236.MTS,Model B,17.630901000075028
+fire/00236.MTS,A+C,114.76166600004944
+fire/00236.MTS,Model C,106.82568800007175
+fire/00236.MTS,Model A,5.596300999968662
+fire/00236.MTS,B+C,126.7500399999335
+fire/00236.MTS,A+B+C,156.51822600011656
+fire/00236.MTS,Model B,21.061042000155794
+fire/00236.MTS,A+C,114.5458650000819
+fire/00236.MTS,B+C,127.98279499997989
+fire/00236.MTS,Model A,5.210652999949161
+fire/00236.MTS,Model B,16.75616100010302
+fire/00236.MTS,A+C,116.79335700000593
+fire/00236.MTS,A+B+C,143.092198000204
+fire/00236.MTS,Model C,118.21273800001109
+fire/00236.MTS,B+C,126.78426000002219
+fire/00236.MTS,Model A,6.44859599992742
+fire/00236.MTS,A+B+C,139.53971899991302
+fire/00236.MTS,A+C,111.56133100007537
+fire/00236.MTS,Model C,128.5408759999882
+fire/00236.MTS,Model B,19.333216999939395
+fire/00236.MTS,A+C,110.93400999993719
+fire/00236.MTS,Model C,105.80399300010868
+fire/00236.MTS,Model A,5.369228000063231
+fire/00236.MTS,A+B+C,137.78491400012172
+fire/00236.MTS,B+C,119.52019799991831
+fire/00236.MTS,Model B,20.467218000021603
+fire/00236.MTS,Model A,9.118274999991627
+fire/00236.MTS,Model C,114.84995800014985
+fire/00236.MTS,B+C,137.51354000009997
+fire/00236.MTS,Model B,18.777742000111175
+fire/00236.MTS,A+B+C,142.55722999996578
+fire/00236.MTS,A+C,114.00076500012801
+fire/00236.MTS,A+C,115.53032899996651
+fire/00236.MTS,Model C,113.31290999987687
+fire/00236.MTS,Model A,5.774030999873503
+fire/00236.MTS,Model B,18.681605999972817
+fire/00236.MTS,A+B+C,139.16601800019635
+fire/00236.MTS,B+C,131.270891999975
+fire/00236.MTS,Model B,16.072556999915832
+fire/00236.MTS,A+B+C,79.35550299998795
+fire/00236.MTS,Model A,4.139699000006658
+fire/00236.MTS,Model C,68.94906299999093
+fire/00236.MTS,B+C,78.06834699999854
+fire/00236.MTS,A+C,67.96464099988953
+fire/00236.MTS,A+B+C,81.76117700008945
+fire/00236.MTS,Model B,12.817029999951046
+fire/00236.MTS,Model A,4.067813000119713
+fire/00236.MTS,Model C,63.85930099986581
+fire/00236.MTS,A+C,70.03319699992971
+fire/00236.MTS,B+C,85.76697199987393
+fire/00236.MTS,A+B+C,83.24082200010707
+fire/00236.MTS,B+C,74.7287359999973
+fire/00236.MTS,Model B,11.561164999875473
+fire/00236.MTS,A+C,66.05383299984169
+fire/00236.MTS,Model A,4.148381000049994
+fire/00236.MTS,Model C,62.04376199980288
+fire/00236.MTS,B+C,77.92002599990155
+fire/00236.MTS,Model A,4.147278999880655
+fire/00236.MTS,A+B+C,76.8164579999393
+fire/00236.MTS,Model C,61.8653589999667
+fire/00236.MTS,Model B,13.379640999801268
+fire/00236.MTS,A+C,65.1972850000675
+fire/00236.MTS,Model A,4.09518600008596
+fire/00236.MTS,A+B+C,82.02245699999366
+fire/00236.MTS,B+C,79.22266000014133
+fire/00236.MTS,Model B,12.357156999996732
+fire/00236.MTS,Model C,61.95999400006258
+fire/00236.MTS,A+C,68.7199999999848
+fire/00236.MTS,B+C,99.99005500003477
+fire/00236.MTS,A+B+C,86.20560500003194
+fire/00236.MTS,Model C,67.07507400005852
+fire/00236.MTS,A+C,69.40261299996564
+fire/00236.MTS,Model A,4.960882999966998
+fire/00236.MTS,Model B,13.657664999982444
+fire/00236.MTS,A+C,70.6489760000295
+fire/00236.MTS,Model A,6.261938999841732
+fire/00236.MTS,B+C,79.27083200002016
+fire/00236.MTS,Model B,12.909357999888016
+fire/00236.MTS,A+B+C,83.78436499992858
+fire/00236.MTS,Model C,69.72827000004145
+fire/00236.MTS,Model B,12.961673000063456
+fire/00236.MTS,Model C,66.57333699990886
+fire/00236.MTS,Model A,5.190336999930878
+fire/00236.MTS,B+C,81.51163100001213
+fire/00236.MTS,A+B+C,82.91344299982484
+fire/00236.MTS,A+C,68.29498199999762
+fire/00236.MTS,Model B,11.655431999997745
+fire/00236.MTS,A+C,64.97340600003554
+fire/00236.MTS,B+C,87.37176099998578
+fire/00236.MTS,Model A,6.6757329998381465
+fire/00236.MTS,Model C,68.43703999993522
+fire/00236.MTS,A+B+C,83.44375999990916
+fire/00236.MTS,A+B+C,85.47923400010404
+fire/00236.MTS,Model B,14.577836000171374
+fire/00236.MTS,Model C,64.6509400000923
+fire/00236.MTS,Model A,3.9104190000216477
+fire/00236.MTS,A+C,70.31965400005902
+fire/00236.MTS,B+C,78.56260100015788
+fire/00236.MTS,A+B+C,80.5727009999373
+fire/00236.MTS,A+C,69.99736399984613
+fire/00236.MTS,Model A,3.9540070001748973
+fire/00236.MTS,B+C,74.97233100002632
+fire/00236.MTS,Model B,11.786187000097925
+fire/00236.MTS,Model C,61.459970999976576
+fire/02814 (2).MTS,B+C,76.45237200017618
+fire/02814 (2).MTS,A+B+C,78.66764300001705
+fire/02814 (2).MTS,Model B,12.52008599999499
+fire/02814 (2).MTS,A+C,67.51170400002593
+fire/02814 (2).MTS,Model C,80.05959499996607
+fire/02814 (2).MTS,Model A,4.228013000101782
+fire/02814 (2).MTS,Model C,62.90139900011127
+fire/02814 (2).MTS,Model A,3.9291150001190545
+fire/02814 (2).MTS,A+B+C,84.54457900006673
+fire/02814 (2).MTS,B+C,75.55293499990512
+fire/02814 (2).MTS,A+C,67.2532159999264
+fire/02814 (2).MTS,Model B,12.025083000025916
+fire/02814 (2).MTS,Model A,4.200288999982149
+fire/02814 (2).MTS,A+C,68.69620500015117
+fire/02814 (2).MTS,Model C,63.91755900017415
+fire/02814 (2).MTS,Model B,11.861841999916578
+fire/02814 (2).MTS,B+C,75.84772699988207
+fire/02814 (2).MTS,A+B+C,84.01462200004062
+fire/02814 (2).MTS,Model A,4.3495270001585595
+fire/02814 (2).MTS,A+C,66.83004999990771
+fire/02814 (2).MTS,Model C,64.63523499996882
+fire/02814 (2).MTS,B+C,75.21593700016638
+fire/02814 (2).MTS,Model B,13.139847999809717
+fire/02814 (2).MTS,A+B+C,80.85988099992392
+fire/02814 (2).MTS,Model A,4.222314999879018
+fire/02814 (2).MTS,A+C,88.04601999986517
+fire/02814 (2).MTS,A+B+C,81.71743000002607
+fire/02814 (2).MTS,B+C,80.80400400012877
+fire/02814 (2).MTS,Model B,13.403708999931041
+fire/02814 (2).MTS,Model C,63.86924399998861
+fire/02814 (2).MTS,Model A,3.988609999851178
+fire/02814 (2).MTS,B+C,76.466764000088
+fire/02814 (2).MTS,Model B,12.10157899981823
+fire/02814 (2).MTS,A+B+C,80.4807960000744
+fire/02814 (2).MTS,Model C,65.80592500017701
+fire/02814 (2).MTS,A+C,67.41255799988721
+fire/02814 (2).MTS,A+C,71.49308000020937
+fire/02814 (2).MTS,Model A,4.505085000118925
+fire/02814 (2).MTS,Model C,61.440363000201614
+fire/02814 (2).MTS,B+C,71.9252910000705
+fire/02814 (2).MTS,A+B+C,78.37374400014596
+fire/02814 (2).MTS,Model B,11.447566000015286
+fire/02814 (2).MTS,A+C,66.35481700004675
+fire/02814 (2).MTS,Model A,3.958002999979726
+fire/02814 (2).MTS,B+C,80.41673599996102
+fire/02814 (2).MTS,Model B,17.919561000098838
+fire/02814 (2).MTS,A+B+C,79.50691500013818
+fire/02814 (2).MTS,Model C,66.77950800008148
+fire/02814 (2).MTS,A+C,67.58365600012439
+fire/02814 (2).MTS,Model B,11.481408999998166
+fire/02814 (2).MTS,Model A,4.4377130000157194
+fire/02814 (2).MTS,B+C,76.9704429999365
+fire/02814 (2).MTS,A+B+C,77.62353199996141
+fire/02814 (2).MTS,Model C,62.41153300015867
+fire/02814 (2).MTS,Model C,64.91392099997029
+fire/02814 (2).MTS,A+B+C,83.76434000001609
+fire/02814 (2).MTS,Model A,4.193890999886207
+fire/02814 (2).MTS,B+C,80.15687100009927
+fire/02814 (2).MTS,A+C,67.14125600001353
+fire/02814 (2).MTS,Model B,11.758254999904239
+fire/02814 (2).MTS,A+C,67.7914079999482
+fire/02814 (2).MTS,Model C,63.50911000004089
+fire/02814 (2).MTS,Model A,4.371401000071273
+fire/02814 (2).MTS,B+C,75.6028260000221
+fire/02814 (2).MTS,Model B,12.169650000032561
+fire/02814 (2).MTS,A+B+C,96.25368299998627
+fire/02814 (2).MTS,Model A,3.7023060001502017
+fire/02814 (2).MTS,Model C,65.011886000093
+fire/02814 (2).MTS,A+B+C,81.559814000002
+fire/02814 (2).MTS,Model B,11.699596999960704
+fire/02814 (2).MTS,B+C,77.03010799991716
+fire/02814 (2).MTS,A+C,69.74472499996409
+fire/02814 (2).MTS,A+B+C,81.54493999995793
+fire/02814 (2).MTS,B+C,76.32650000005015
+fire/02814 (2).MTS,Model C,65.83416100011164
+fire/02814 (2).MTS,Model A,4.032379000136643
+fire/02814 (2).MTS,Model B,11.43783599991366
+fire/02814 (2).MTS,A+C,65.40720099997088
+fire/02814 (2).MTS,Model A,4.792972999894118
+fire/02814 (2).MTS,Model B,12.53437400009716
+fire/02814 (2).MTS,B+C,74.05644800019218
+fire/02814 (2).MTS,A+C,66.32842199996958
+fire/02814 (2).MTS,A+B+C,79.29601199998615
+fire/02814 (2).MTS,Model C,66.51350299989645
+fire/02814 (2).MTS,A+B+C,101.54825299991899
+fire/02814 (2).MTS,Model C,69.63328000006186
+fire/02814 (2).MTS,Model B,12.493714999891381
+fire/02814 (2).MTS,B+C,75.74683799998638
+fire/02814 (2).MTS,A+C,71.23969099984606
+fire/02814 (2).MTS,Model A,4.364712000096915
+fire/02814 (2).MTS,Model A,4.130522999957975
+fire/02814 (2).MTS,Model B,12.914147999936176
+fire/02814 (2).MTS,B+C,77.57871399985561
+fire/02814 (2).MTS,A+C,69.11697000009553
+fire/02814 (2).MTS,Model C,64.7463959999186
+fire/02814 (2).MTS,A+B+C,81.34235300008186
+fire/02814 (2).MTS,A+B+C,79.65138800000204
+fire/02814 (2).MTS,A+C,67.4906199999441
+fire/02814 (2).MTS,Model A,4.343239000036192
+fire/02814 (2).MTS,Model C,62.65914599998723
+fire/02814 (2).MTS,B+C,77.26113200010332
+fire/02814 (2).MTS,Model B,11.876431000018783
+fire/02814 (2).MTS,B+C,72.80623499991634
+fire/02814 (2).MTS,Model A,4.1575620000458
+fire/02814 (2).MTS,Model C,62.84202100005132
+fire/02814 (2).MTS,Model B,17.820551999875534
+fire/02814 (2).MTS,A+C,80.01997100018343
+fire/02814 (2).MTS,A+B+C,78.22411700021803
+fire/02814 (2).MTS,Model A,4.080817000158277
+fire/02814 (2).MTS,Model B,12.049909000097614
+fire/02814 (2).MTS,A+C,68.66214999990916
+fire/02814 (2).MTS,A+B+C,87.06565300008151
+fire/02814 (2).MTS,B+C,76.50662399987596
+fire/02814 (2).MTS,Model C,67.25926300009633
+fire/02814 (2).MTS,Model C,64.06270200000108
+fire/02814 (2).MTS,B+C,76.44200899994757
+fire/02814 (2).MTS,Model A,4.777389000082621
+fire/02814 (2).MTS,A+C,68.54767199979506
+fire/02814 (2).MTS,Model B,12.337548000004972
+fire/02814 (2).MTS,A+B+C,82.68659400005163
+fire/02815 (2).MTS,B+C,84.42444999991494
+fire/02815 (2).MTS,A+B+C,79.81807799978924
+fire/02815 (2).MTS,Model A,4.45340600003874
+fire/02815 (2).MTS,A+C,71.97344699989117
+fire/02815 (2).MTS,Model B,20.857367000189697
+fire/02815 (2).MTS,Model C,80.09150600014436
+fire/02815 (2).MTS,A+B+C,138.923572000067
+fire/02815 (2).MTS,B+C,126.4211879999948
+fire/02815 (2).MTS,Model B,16.86593299996275
+fire/02815 (2).MTS,Model A,5.042443000093044
+fire/02815 (2).MTS,A+C,117.5596810001025
+fire/02815 (2).MTS,Model C,105.25589500002752
+fire/02815 (2).MTS,B+C,132.25746000011895
+fire/02815 (2).MTS,Model A,6.238694000103351
+fire/02815 (2).MTS,A+C,124.21617300014987
+fire/02815 (2).MTS,A+B+C,140.74640100011493
+fire/02815 (2).MTS,Model B,18.63352999998824
+fire/02815 (2).MTS,Model C,113.14551000009487
+fire/02815 (2).MTS,Model B,19.07927299998846
+fire/02815 (2).MTS,Model A,6.158368000114933
+fire/02815 (2).MTS,A+B+C,140.30555900012587
+fire/02815 (2).MTS,Model C,114.94775999995
+fire/02815 (2).MTS,B+C,126.1924729999464
+fire/02815 (2).MTS,A+C,113.68654600005357
+fire/02815 (2).MTS,Model C,106.26088300000447
+fire/02815 (2).MTS,A+B+C,131.69249999987187
+fire/02815 (2).MTS,A+C,112.94485700000223
+fire/02815 (2).MTS,Model B,18.350472000065565
+fire/02815 (2).MTS,Model A,5.6709240000145655
+fire/02815 (2).MTS,B+C,127.60305100005098
+fire/02815 (2).MTS,Model B,17.917420999992828
+fire/02815 (2).MTS,A+C,109.3419480000648
+fire/02815 (2).MTS,B+C,124.94206299993493
+fire/02815 (2).MTS,Model A,5.500308000137011
+fire/02815 (2).MTS,Model C,110.54605499998615
+fire/02815 (2).MTS,A+B+C,126.61564199993336
+fire/02815 (2).MTS,B+C,124.90929299997333
+fire/02815 (2).MTS,Model C,88.66720300011366
+fire/02815 (2).MTS,A+B+C,133.00758600007612
+fire/02815 (2).MTS,Model A,5.858948000195596
+fire/02815 (2).MTS,A+C,113.03165599997556
+fire/02815 (2).MTS,Model B,16.953478000004907
+fire/02815 (2).MTS,Model C,114.05852200005029
+fire/02815 (2).MTS,A+C,118.06742900012068
+fire/02815 (2).MTS,B+C,121.77100200005953
+fire/02815 (2).MTS,Model B,17.03234599995085
+fire/02815 (2).MTS,Model A,5.333594999910929
+fire/02815 (2).MTS,A+B+C,122.81818299993574
+fire/02815 (2).MTS,Model A,5.645317000016803
+fire/02815 (2).MTS,A+B+C,128.93625499987138
+fire/02815 (2).MTS,B+C,130.70960999993986
+fire/02815 (2).MTS,Model C,118.83340200006387
+fire/02815 (2).MTS,A+C,122.33001899994633
+fire/02815 (2).MTS,Model B,19.21653499994136
+fire/02815 (2).MTS,Model B,20.162238000011712
+fire/02815 (2).MTS,B+C,135.20056800007296
+fire/02815 (2).MTS,A+B+C,142.55692799997632
+fire/02815 (2).MTS,Model C,104.13383700006307
+fire/02815 (2).MTS,Model A,6.321479999996882
+fire/02815 (2).MTS,A+C,112.43136100006268
+fire/02815 (2).MTS,B+C,133.92624499988415
+fire/02815 (2).MTS,Model B,17.456795000043712
+fire/02815 (2).MTS,Model A,5.485867000061262
+fire/02815 (2).MTS,Model C,102.72523399999045
+fire/02815 (2).MTS,A+B+C,136.21895699998277
+fire/02815 (2).MTS,A+C,114.51390700017328
+fire/02815 (2).MTS,B+C,126.47485899992716
+fire/02815 (2).MTS,A+B+C,139.13347000016074
+fire/02815 (2).MTS,Model B,19.517136999866125
+fire/02815 (2).MTS,Model C,78.75230900003771
+fire/02815 (2).MTS,Model A,3.920417000017551
+fire/02815 (2).MTS,A+C,65.34479100014323
+fire/02815 (2).MTS,B+C,74.0649320000557
+fire/02815 (2).MTS,A+C,65.8694960000048
+fire/02815 (2).MTS,Model C,64.56200000002354
+fire/02815 (2).MTS,A+B+C,80.48397800007479
+fire/02815 (2).MTS,Model B,12.203719999888563
+fire/02815 (2).MTS,Model A,4.050801000175852
+fire/02815 (2).MTS,Model A,3.9553419999265316
+fire/02815 (2).MTS,B+C,77.96958700009782
+fire/02815 (2).MTS,Model B,13.389203000087946
+fire/02815 (2).MTS,Model C,63.549579999971684
+fire/02815 (2).MTS,A+B+C,79.2429529999481
+fire/02815 (2).MTS,A+C,67.95310400002563
+fire/02815 (2).MTS,A+C,68.27213100018525
+fire/02815 (2).MTS,Model C,65.81069499998193
+fire/02815 (2).MTS,B+C,77.26470400007202
+fire/02815 (2).MTS,A+B+C,89.22120300007919
+fire/02815 (2).MTS,Model A,6.7836959999567625
+fire/02815 (2).MTS,Model B,18.893763000050967
+fire/02815 (2).MTS,Model A,6.055138999954579
+fire/02815 (2).MTS,B+C,76.40335400014919
+fire/02815 (2).MTS,A+B+C,77.45796699987295
+fire/02815 (2).MTS,A+C,70.20417700005055
+fire/02815 (2).MTS,Model B,12.737229999856936
+fire/02815 (2).MTS,Model C,65.13983000013468
+fire/02815 (2).MTS,Model C,64.56327799992323
+fire/02815 (2).MTS,A+C,70.50074499989023
+fire/02815 (2).MTS,B+C,80.27114599985907
+fire/02815 (2).MTS,A+B+C,82.02335100008895
+fire/02815 (2).MTS,Model B,11.660025000082896
+fire/02815 (2).MTS,Model A,3.8198069998998108
+fire/02815 (2).MTS,A+C,66.14446000003227
+fire/02815 (2).MTS,Model C,65.31206499994369
+fire/02815 (2).MTS,A+B+C,118.37541899990356
+fire/02815 (2).MTS,Model A,24.982488999967245
+fire/02815 (2).MTS,Model B,61.68064200005574
+fire/02815 (2).MTS,B+C,330.9250100001009
+fire/02815 (2).MTS,Model B,49.49852499998997
+fire/02815 (2).MTS,A+C,204.63964100008525
+fire/02815 (2).MTS,A+B+C,142.95502499999202
+fire/02815 (2).MTS,Model A,4.314608999948177
+fire/02815 (2).MTS,B+C,76.33557500003008
+fire/02815 (2).MTS,Model C,65.89507600006073
+fire/02815 (2).MTS,A+B+C,85.30575600002521
+fire/02815 (2).MTS,B+C,76.11649199998283
+fire/02815 (2).MTS,Model C,61.99041100012437
+fire/02815 (2).MTS,A+C,86.56125399988923
+fire/02815 (2).MTS,Model B,57.9408290000174
+fire/02815 (2).MTS,Model A,31.050769000103173

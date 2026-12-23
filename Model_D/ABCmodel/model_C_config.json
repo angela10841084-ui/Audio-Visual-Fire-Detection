@@ -1,0 +1,28 @@
+{
+  "image_size": [
+    128,
+    128
+  ],
+  "color": "RGB",
+  "normalization_divisor": 255.0,
+  "labels": {
+    "normal": 0,
+    "fire": 1
+  },
+  "threshold": 0.5,
+  "video_window_seconds": 5.0,
+  "frame_sample_hz": 2.0,
+  "aggregation": "mean",
+  "resize_interpolation": "INTER_AREA",
+  "brightness_stage": "before_resize",
+  "source": "DeepQuestAI/Fire-Smoke-Dataset",
+  "dataset_preparation": "128x128 JPEG quality 95; exact resized-pixel duplicate filtering, official test fold retained, stratified validation from original train",
+  "tensorflow_version": "2.21.0",
+  "epochs_completed": 10,
+  "best_epoch": 9,
+  "class_weights": [
+    1.4665792922673657,
+    0.7586440677966102
+  ],
+  "seed": 42
+}
